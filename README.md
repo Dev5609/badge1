@@ -1,2 +1,2 @@
 # badge1
-yeah idk what am i doing with my life
+yeah idk what am i doing with my life.
